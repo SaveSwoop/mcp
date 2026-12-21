@@ -1,5 +1,7 @@
 # SaveSwoop MCP Server
 
+[![mcptry status](https://mcptry.com/badge/com.saveswoop/mcp.svg)](https://mcptry.com/servers/com.saveswoop/mcp)
+
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[SaveSwoop](https://saveswoop.com)** (`com.saveswoop/mcp`).
 
 Query live, verified promo codes, Swoopons, and automatic store discounts from Claude, ChatGPT, Gemini, Muse, Grok, or any MCP-compatible assistant. No API key or user account is required.
