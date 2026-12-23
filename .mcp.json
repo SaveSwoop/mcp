@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saveswoop": {
+      "type": "http",
+      "url": "https://saveswoop.com/mcp"
+    }
+  }
+}

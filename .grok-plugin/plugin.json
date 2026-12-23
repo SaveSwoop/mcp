@@ -1,0 +1,22 @@
+{
+  "name": "saveswoop",
+  "version": "1.0.2",
+  "description": "Search verified promo codes, Swoopons, and automatic store discounts worldwide via the SaveSwoop remote MCP server.",
+  "author": {
+    "name": "SaveSwoop",
+    "url": "https://saveswoop.com"
+  },
+  "homepage": "https://saveswoop.com/ai",
+  "repository": "https://github.com/SaveSwoop/mcp",
+  "license": "MIT",
+  "keywords": [
+    "saveswoop",
+    "coupons",
+    "promo-codes",
+    "discounts",
+    "deals",
+    "shopping",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
